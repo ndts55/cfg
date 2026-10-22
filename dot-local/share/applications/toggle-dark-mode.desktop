@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Toggle Dark Mode
+Comment=Switch between light and dark mode
+Exec=/usr/bin/bash -c "$HOME/.local/bin/toggle-dark-mode"
+Icon=preferences-desktop-color
+Terminal=false
+Categories=Settings;

@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+current=$(kreadconfig6 --file kdeglobals --group General --key ColorScheme)
+
+if [[ "$current" == "BreezeDark" ]]; then
+  plasma-apply-colorscheme BreezeLight
+else
+  plasma-apply-colorscheme BreezeDark
+fi
