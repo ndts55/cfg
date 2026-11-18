@@ -1,99 +1,162 @@
 {
-  "telemetry.enableTelemetry": false,
-  "extensions.ignoreRecommendations": true,
-  "files.trimTrailingWhitespace": true,
-  "files.insertFinalNewline": true,
-  "editor.lineNumbers": "relative",
-  "editor.wordWrap": "on",
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "chat.plugins.enabled": true,
+  "cmake.showConfigureWithDebuggerNotification": false,
+  "commands.populateCommandPalette": true,
+  "diffEditor.ignoreTrimWhitespace": false,
   "editor.fontSize": 14,
+  "editor.formatOnSave": true,
+  "editor.lineNumbers": "relative",
+  "editor.snippetSuggestions": "top",
+  "editor.wordWrap": "on",
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.excludeGitIgnore": true,
+  "explorer.openEditors.sortOrder": "alphabetical",
+  "extensions.ignoreRecommendations": true,
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.ignoreMissingGitWarning": true,
+  "git.openRepositoryInParentFolders": "always",
+  "nix.enableLanguageServer": true,
+  "python.analysis.typeCheckingMode": "standard",
+  "python.terminal.useEnvFile": true,
+  "search.experimental.useIgnoreFilesInFindFiles": true,
+  "task.allowAutomaticTasks": "on",
+  "telemetry.enableTelemetry": false,
+  "telemetry.telemetryLevel": "off",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "testing.automaticallyOpenTestResults": "neverOpen",
+  "update.showReleaseNotes": false,
   "vim.normalModeKeyBindings": [
     {
-      "before": [";", "f"],
-      "commands": ["workbench.action.quickOpen"]
+      "before": [
+        ";",
+        "f"
+      ],
+      "commands": [
+        "workbench.action.quickOpen"
+      ]
     },
     {
-      "before": ["K"],
-      "commands": ["editor.action.showHover"]
+      "before": [
+        "K"
+      ],
+      "commands": [
+        "editor.action.showHover"
+      ]
     },
     {
-      "before": [";", "a"],
-      "commands": ["workbench.action.showCommands"]
+      "before": [
+        ";",
+        "a"
+      ],
+      "commands": [
+        "workbench.action.showCommands"
+      ]
     },
     {
-      "before": [";", "s"],
-      "commands": ["workbench.action.showAllSymbols"]
+      "before": [
+        ";",
+        "s"
+      ],
+      "commands": [
+        "workbench.action.showAllSymbols"
+      ]
     },
     {
-      "before": [";", "d"],
-      "commands": ["workbench.action.gotoSymbol"]
+      "before": [
+        ";",
+        "d"
+      ],
+      "commands": [
+        "workbench.action.gotoSymbol"
+      ]
     },
     {
-      "before": [";", "e"],
-      "commands": ["workbench.action.showAllEditors"]
+      "before": [
+        ";",
+        "e"
+      ],
+      "commands": [
+        "workbench.action.showAllEditors"
+      ]
     },
     {
-      "before": [",", ","],
-      "commands": ["workbench.files.action.showActiveFileInExplorer"]
+      "before": [
+        ",",
+        ","
+      ],
+      "commands": [
+        "workbench.files.action.showActiveFileInExplorer"
+      ]
     },
     {
-      "before": [" "],
-      "commands": ["workbench.action.files.save"]
+      "before": [
+        " "
+      ],
+      "commands": [
+        "workbench.action.files.save"
+      ]
     },
     {
-      "before": [";", "t"],
-      "commands": ["workbench.action.terminal.focus"]
+      "before": [
+        ";",
+        "t"
+      ],
+      "commands": [
+        "workbench.action.terminal.focus"
+      ]
     },
     {
-      "before": [";", "c", "c"],
-      "commands": ["gcov-viewer.toggle"]
+      "before": [
+        ";",
+        "c",
+        "c"
+      ],
+      "commands": [
+        "gcov-viewer.toggle"
+      ]
     },
     {
-      "before": [";", "c", "r"],
-      "commands": ["gcov-viewer.reloadGcdaFiles"]
+      "before": [
+        ";",
+        "c",
+        "r"
+      ],
+      "commands": [
+        "gcov-viewer.reloadGcdaFiles"
+      ]
     }
   ],
   "vim.visualModeKeyBindings": [
     {
-      "before": [">"],
-      "commands": ["editor.action.indentLines"]
+      "before": [
+        ">"
+      ],
+      "commands": [
+        "editor.action.indentLines"
+      ]
     },
     {
-      "before": ["<"],
-      "commands": ["editor.action.outdentLines"]
+      "before": [
+        "<"
+      ],
+      "commands": [
+        "editor.action.outdentLines"
+      ]
     }
   ],
-  "telemetry.telemetryLevel": "off",
-  "explorer.excludeGitIgnore": true,
-  "explorer.openEditors.sortOrder": "alphabetical",
-  "task.allowAutomaticTasks": "on",
-  "git.autofetch": true,
-  "git.confirmSync": false,
-  "git.enableSmartCommit": true,
-  "python.analysis.typeCheckingMode": "standard",
-  "terminal.integrated.fontSize": 14,
-  "editor.snippetSuggestions": "top",
-  "git.ignoreMissingGitWarning": true,
-  "diffEditor.ignoreTrimWhitespace": false,
-  "workbench.colorTheme": "Light 2026",
-  "chat.plugins.enabled": true,
-  "testing.automaticallyOpenTestResults": "neverOpen",
-  "python.terminal.useEnvFile": true,
-  "explorer.confirmDelete": false,
-  "commands.populateCommandPalette": true,
-  "workbench.secondarySideBar.defaultVisibility": "hidden",
-  "git.openRepositoryInParentFolders": "always",
-  "editor.formatOnSave": true,
-  "search.experimental.useIgnoreFilesInFindFiles": true,
-  "workbench.startupEditor": "none",
-  "explorer.confirmDragAndDrop": false,
-  "update.showReleaseNotes": false,
-  "terminal.integrated.stickyScroll.enabled": false,
-  "cmake.showConfigureWithDebuggerNotification": false,
-  "nix.enableLanguageServer": true,
   "window.autoDetectColorScheme": true,
-  "window.titleBarStyle": "native",
   "window.customTitleBarVisibility": "never",
-  "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
+  "window.titleBarStyle": "native",
+  "workbench.colorTheme": "Light 2026",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.startupEditor": "none"
 }
