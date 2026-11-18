@@ -1,0 +1,66 @@
+#!/usr/bin/python3
+
+import contextlib
+import argparse
+import sys
+import json
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        prog="sort-json",
+        description="Sort top-level object in json files alphanumerically by key.",
+    )
+
+    parser.add_argument(
+        "-i", "--in-place", action="store_true", help="Write sorted output to the file."
+    )
+    parser.add_argument(
+        "-f", "--fail", action="store_true", help="Fail entirely on first failed file."
+    )
+
+    parser.add_argument("filenames", nargs="+", help="Filenames to sort.")
+
+    return parser.parse_args()
+
+
+def process(filename: str, in_place: bool):
+    with open(filename, "r") as file:
+        content = json.load(file)
+
+    with (
+        open(filename, "w") if in_place else contextlib.nullcontext(sys.stdout)
+    ) as file:
+        json.dump(content, file, sort_keys=True, indent=2)
+        file.write("\n")
+
+
+if __name__ == "__main__":
+    args = parse_args()
+    inform_user = lambda f: (
+        print(f"Processed \t{f}") if args.in_place else lambda f: None
+    )
+    failed_count = 0
+    for filename in args.filenames:
+        try:
+            process(filename, args.in_place)
+            inform_user(filename)
+        except (
+            FileNotFoundError,
+            PermissionError,
+            IsADirectoryError,
+            FileExistsError,
+            UnicodeDecodeError,
+            UnicodeEncodeError,
+            OSError,
+            json.JSONDecodeError,
+            TypeError,
+            ValueError,
+            OverflowError,
+        ) as e:
+            print(str(e), file=sys.stdout)
+            if args.fail:
+                exit(1)
+            else:
+                failed_count += 1
+    exit(failed_count != 0)
