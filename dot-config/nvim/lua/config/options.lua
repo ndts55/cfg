@@ -3,6 +3,7 @@
 -- Add any additional options here
 
 vim.opt.wrap = true
+vim.opt.shiftwidth = 4
 
 return {
   -- add more treesitter parsers
