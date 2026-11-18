@@ -145,15 +145,15 @@
     "commands.populateCommandPalette": true,
     "workbench.secondarySideBar.defaultVisibility": "hidden",
     "git.openRepositoryInParentFolders": "always",
-    "[uiua]": {
-        "editor.defaultFormatter": "uiua-lang.uiua-vscode"
-    },
     "editor.formatOnSave": true,
-    "uiua.inlayHints.inlineSignatureHints": false,
-    "zig.zls.enabled": "on",
-    "zig.zls.semanticTokens": "full",
     "search.experimental.useIgnoreFilesInFindFiles": true,
     "workbench.startupEditor": "none",
     "explorer.confirmDragAndDrop": false,
-    "window.titleBarStyle": "native"
+    "update.showReleaseNotes": false,
+    "terminal.integrated.stickyScroll.enabled": false,
+    "cmake.showConfigureWithDebuggerNotification": false,
+    "nix.enableLanguageServer": true,
+    "window.autoDetectColorScheme": true,
+    "window.titleBarStyle": "native",
+    "window.customTitleBarVisibility": "never"
 }
