@@ -1,0 +1,2 @@
+#!/bin/bash
+bat ~/.local/share/resources/nix-flake-cheatsheet.md
