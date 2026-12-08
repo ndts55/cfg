@@ -1,6 +1,6 @@
 {
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "chat.plugins.enabled": true,
   "cmake.showConfigureWithDebuggerNotification": false,
@@ -36,127 +36,69 @@
   "update.showReleaseNotes": false,
   "vim.normalModeKeyBindings": [
     {
-      "before": [
-        ";",
-        "f"
-      ],
-      "commands": [
-        "workbench.action.quickOpen"
-      ]
+      "before": [";", "f"],
+      "commands": ["workbench.action.quickOpen"],
     },
     {
-      "before": [
-        "K"
-      ],
-      "commands": [
-        "editor.action.showHover"
-      ]
+      "before": ["K"],
+      "commands": ["editor.action.showHover"],
     },
     {
-      "before": [
-        ";",
-        "a"
-      ],
-      "commands": [
-        "workbench.action.showCommands"
-      ]
+      "before": [";", "a"],
+      "commands": ["workbench.action.showCommands"],
     },
     {
-      "before": [
-        ";",
-        "s"
-      ],
-      "commands": [
-        "workbench.action.showAllSymbols"
-      ]
+      "before": [";", "s"],
+      "commands": ["workbench.action.showAllSymbols"],
     },
     {
-      "before": [
-        ";",
-        "d"
-      ],
-      "commands": [
-        "workbench.action.gotoSymbol"
-      ]
+      "before": [";", "d"],
+      "commands": ["workbench.action.gotoSymbol"],
     },
     {
-      "before": [
-        ";",
-        "e"
-      ],
-      "commands": [
-        "workbench.action.showAllEditors"
-      ]
+      "before": [";", "e"],
+      "commands": ["workbench.action.showAllEditors"],
     },
     {
-      "before": [
-        ",",
-        ","
-      ],
-      "commands": [
-        "workbench.files.action.showActiveFileInExplorer"
-      ]
+      "before": [",", ","],
+      "commands": ["workbench.files.action.showActiveFileInExplorer"],
     },
     {
-      "before": [
-        " "
-      ],
-      "commands": [
-        "workbench.action.files.save"
-      ]
+      "before": [" "],
+      "commands": ["workbench.action.files.save"],
     },
     {
-      "before": [
-        ";",
-        "t"
-      ],
-      "commands": [
-        "workbench.action.terminal.focus"
-      ]
+      "before": [";", "t"],
+      "commands": ["workbench.action.terminal.focus"],
     },
     {
-      "before": [
-        ";",
-        "c",
-        "c"
-      ],
-      "commands": [
-        "gcov-viewer.toggle"
-      ]
+      "before": [";", "c", "c"],
+      "commands": ["gcov-viewer.toggle"],
     },
     {
-      "before": [
-        ";",
-        "c",
-        "r"
-      ],
-      "commands": [
-        "gcov-viewer.reloadGcdaFiles"
-      ]
-    }
+      "before": [";", "c", "r"],
+      "commands": ["gcov-viewer.reloadGcdaFiles"],
+    },
   ],
   "vim.visualModeKeyBindings": [
     {
-      "before": [
-        ">"
-      ],
-      "commands": [
-        "editor.action.indentLines"
-      ]
+      "before": [">"],
+      "commands": ["editor.action.indentLines"],
     },
     {
-      "before": [
-        "<"
-      ],
-      "commands": [
-        "editor.action.outdentLines"
-      ]
-    }
+      "before": ["<"],
+      "commands": ["editor.action.outdentLines"],
+    },
   ],
   "window.autoDetectColorScheme": true,
   "window.customTitleBarVisibility": "never",
   "window.titleBarStyle": "native",
   "workbench.colorTheme": "Light 2026",
   "workbench.secondarySideBar.defaultVisibility": "hidden",
-  "workbench.startupEditor": "none"
+  "workbench.startupEditor": "none",
+  "[cpp]": {
+    "editor.defaultFormatter": "xaver.clang-format",
+  },
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "zig.zls.enabled": "on",
 }
