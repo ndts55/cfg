@@ -1,0 +1,7 @@
+#!/usr/bin/bash
+(
+    cd "$HOME/.local/share/resources" || exit
+    fd --type f |
+        fzf --preview 'bat --color=always {}' |
+        xargs -r -d '\n' bat --
+)
